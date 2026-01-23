@@ -3,7 +3,7 @@ const axios = require('axios');
 const readline = require('readline');
 
 // Configuración
-const LOGIN_URL = 'https://auth.roblox.com/v2/login';
+const LOGIN_URL = 'https://www.roblox.com/es/login';
 const REPORT_URL = 'https://www.roblox.com/abusereport/submit';
 
 // Interfaz para entrada de datos
